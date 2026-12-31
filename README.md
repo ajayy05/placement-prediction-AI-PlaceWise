@@ -123,7 +123,7 @@ The dataset is divided into training and testing subsets using `train_test_split
 
 ## 🌐 Live Demo
 
-**Live Application:** [Add Your Streamlit App Link Here]
+**Live Application:** [https://placement-prediction-ai-ajay.streamlit.app/]
 
 ## 👨‍💻 Developer
 

@@ -1,0 +1,301 @@
+Student_ID,Age,Department,Degree,CGPA,Aptitude_Score,Technical_Score,Communication_Score,Projects,Placed
+STU001,23,Computer Science,MCA,7.99,86,38,48,2,1
+STU002,22,Commerce,BBA,8.02,73,88,73,2,1
+STU003,20,Information Technology,B.Tech,6.49,84,59,61,1,1
+STU004,20,Electronics,M.Tech,7.65,100,61,59,2,1
+STU005,21,Electronics,B.Tech,7.88,82,78,57,2,1
+STU006,20,Information Technology,B.Tech,7.91,72,74,75,4,1
+STU007,23,Commerce,MBA,5.43,56,59,75,2,1
+STU008,21,Commerce,MBA,7.0,48,46,54,1,1
+STU009,23,Computer Science,B.Tech,7.86,66,76,57,0,1
+STU010,24,Electronics,M.Tech,7.71,63,68,73,3,1
+STU011,25,Management,BBA,5.81,48,65,54,4,1
+STU012,20,Computer Science,BCA,6.84,79,36,73,1,1
+STU013,22,Computer Science,MCA,7.44,70,92,63,0,1
+STU014,20,Electronics,M.Tech,8.63,87,78,87,1,1
+STU015,22,Mechanical,M.Tech,7.87,68,45,52,1,1
+STU016,22,Commerce,MBA,7.64,55,34,70,2,1
+STU017,20,Commerce,MBA,7.03,52,38,60,3,1
+STU018,25,Mechanical,M.Tech,5.96,49,48,96,4,1
+STU019,25,Mechanical,B.Tech,7.67,63,48,49,5,1
+STU020,23,Mechanical,B.Tech,8.36,79,96,69,2,1
+STU021,24,Mechanical,B.Tech,8.73,58,59,76,2,1
+STU022,21,Information Technology,BCA,7.3,78,33,66,2,1
+STU023,20,Computer Science,MCA,7.23,61,60,81,4,1
+STU024,23,Electronics,B.Tech,6.06,65,63,100,5,-1
+STU025,21,Information Technology,MCA,5.0,57,38,59,2,-1
+STU026,22,Electronics,B.Tech,9.44,58,59,92,0,1
+STU027,22,Commerce,BBA,9.02,61,71,77,1,-1
+STU028,20,Computer Science,B.Tech,6.95,63,68,59,3,1
+STU029,24,Electronics,M.Tech,7.53,68,100,89,1,1
+STU030,25,Mechanical,B.Tech,7.48,77,39,79,6,1
+STU031,25,Information Technology,B.Tech,5.0,56,57,71,1,1
+STU032,21,Mechanical,M.Tech,5.59,75,52,66,4,1
+STU033,25,Commerce,BBA,7.66,83,63,67,2,1
+STU034,25,Mechanical,M.Tech,7.27,86,78,92,0,1
+STU035,25,Electronics,B.Tech,6.66,89,73,57,3,1
+STU036,23,Mechanical,B.Tech,7.84,36,74,68,4,1
+STU037,22,Electronics,B.Tech,8.09,63,83,81,3,-1
+STU038,20,Management,BBA,7.6,85,51,65,5,1
+STU039,25,Computer Science,MCA,7.78,100,65,38,2,1
+STU040,24,Mechanical,M.Tech,5.89,39,46,73,2,0
+STU041,24,Computer Science,MCA,7.68,81,70,77,1,1
+STU042,20,Information Technology,B.Tech,7.41,81,60,74,0,1
+STU043,24,Computer Science,BCA,5.84,41,25,57,5,0
+STU044,20,Management,BBA,7.1,88,66,55,2,1
+STU045,23,Computer Science,MCA,5.75,68,42,73,2,1
+STU046,21,Mechanical,M.Tech,6.08,54,67,64,1,1
+STU047,22,Management,BBA,8.32,68,89,72,2,1
+STU048,20,Management,MBA,7.37,85,53,71,2,1
+STU049,23,Mechanical,M.Tech,6.72,62,94,82,4,1
+STU050,24,Information Technology,BCA,8.32,56,71,100,5,1
+STU051,23,Information Technology,BCA,7.9,87,75,62,1,1
+STU052,24,Mechanical,B.Tech,6.85,37,40,86,1,0
+STU053,23,Management,BBA,9.74,85,69,73,3,1
+STU054,23,Mechanical,M.Tech,7.9,61,83,89,3,-1
+STU055,21,Mechanical,B.Tech,7.34,73,91,61,2,1
+STU056,21,Computer Science,BCA,6.63,83,25,55,3,1
+STU057,23,Electronics,M.Tech,6.14,75,71,72,5,-1
+STU058,22,Computer Science,B.Tech,6.27,64,66,67,1,1
+STU059,23,Information Technology,BCA,7.78,73,45,66,4,1
+STU060,24,Mechanical,M.Tech,7.58,34,49,62,1,1
+STU061,23,Electronics,B.Tech,7.45,93,47,70,3,1
+STU062,24,Management,MBA,6.65,78,67,42,2,1
+STU063,21,Management,MBA,8.0,78,43,74,0,1
+STU064,24,Mechanical,M.Tech,7.67,58,47,76,0,1
+STU065,21,Computer Science,B.Tech,7.23,72,56,73,3,1
+STU066,22,Mechanical,M.Tech,9.8,73,48,62,2,1
+STU067,22,Electronics,B.Tech,7.93,100,72,62,1,1
+STU068,22,Electronics,B.Tech,6.79,94,61,90,0,1
+STU069,21,Management,BBA,7.39,87,61,43,3,1
+STU070,21,Commerce,BBA,7.71,62,27,77,2,1
+STU071,22,Information Technology,BCA,7.6,76,74,64,5,1
+STU072,21,Mechanical,B.Tech,8.03,94,62,61,2,1
+STU073,21,Electronics,B.Tech,5.0,45,40,64,1,0
+STU074,22,Computer Science,B.Tech,8.3,58,56,74,2,1
+STU075,20,Commerce,MBA,6.98,49,39,76,3,0
+STU076,22,Computer Science,MCA,6.23,86,65,77,0,1
+STU077,21,Mechanical,M.Tech,7.78,68,73,69,1,1
+STU078,23,Computer Science,MCA,8.25,90,54,40,0,1
+STU079,22,Management,MBA,6.81,53,64,62,3,1
+STU080,21,Computer Science,BCA,7.87,78,89,75,1,1
+STU081,22,Electronics,B.Tech,6.62,47,90,91,3,1
+STU082,24,Computer Science,MCA,7.62,71,47,66,0,1
+STU083,22,Management,MBA,7.46,70,64,51,1,1
+STU084,21,Computer Science,BCA,7.61,43,66,80,2,1
+STU085,23,Information Technology,B.Tech,7.6,89,85,65,3,1
+STU086,23,Commerce,BBA,6.67,57,68,61,1,1
+STU087,24,Information Technology,BCA,5.98,32,30,67,3,1
+STU088,23,Information Technology,MCA,6.02,58,48,54,0,1
+STU089,22,Commerce,MBA,9.2,77,100,65,2,1
+STU090,22,Computer Science,B.Tech,8.22,67,63,79,2,1
+STU091,20,Information Technology,MCA,7.9,56,46,66,2,1
+STU092,23,Commerce,BBA,6.59,65,67,52,3,1
+STU093,21,Computer Science,BCA,7.17,72,81,51,1,1
+STU094,21,Electronics,M.Tech,6.75,30,36,55,1,1
+STU095,20,Commerce,B.Com,6.49,53,70,45,3,1
+STU096,20,Mechanical,B.Tech,6.96,48,65,51,1,1
+STU097,25,Information Technology,BCA,8.42,95,80,86,1,1
+STU098,25,Electronics,B.Tech,6.6,63,93,64,2,1
+STU099,20,Information Technology,MCA,8.93,80,84,50,1,1
+STU100,25,Commerce,B.Com,8.13,79,89,71,1,1
+STU101,24,Computer Science,MCA,5.39,68,64,50,0,1
+STU102,24,Electronics,B.Tech,9.56,78,84,89,3,1
+STU103,25,Information Technology,BCA,8.17,73,66,65,3,1
+STU104,23,Computer Science,BCA,5.71,69,65,45,2,1
+STU105,21,Mechanical,B.Tech,6.88,60,78,87,2,1
+STU106,24,Mechanical,B.Tech,7.33,71,79,66,2,1
+STU107,21,Electronics,B.Tech,6.81,78,70,49,3,1
+STU108,20,Electronics,B.Tech,6.91,62,74,71,2,1
+STU109,23,Electronics,M.Tech,7.24,68,82,83,2,-1
+STU110,25,Management,MBA,8.24,64,84,76,2,1
+STU111,24,Electronics,B.Tech,6.64,74,47,73,4,1
+STU112,23,Information Technology,B.Tech,7.63,72,75,64,3,1
+STU113,22,Computer Science,B.Tech,8.72,73,70,51,2,1
+STU114,22,Electronics,B.Tech,9.8,70,100,70,1,1
+STU115,21,Commerce,MBA,5.73,39,69,63,6,1
+STU116,24,Management,MBA,8.22,91,89,75,0,1
+STU117,21,Electronics,B.Tech,5.78,51,79,78,4,1
+STU118,20,Electronics,M.Tech,6.82,72,48,73,0,1
+STU119,20,Mechanical,M.Tech,6.92,94,63,63,4,1
+STU120,24,Computer Science,B.Tech,7.26,69,64,67,2,-1
+STU121,25,Management,MBA,7.7,65,84,81,2,-1
+STU122,22,Computer Science,BCA,7.32,69,90,32,1,1
+STU123,21,Mechanical,B.Tech,6.17,51,100,92,0,1
+STU124,23,Electronics,M.Tech,5.2,59,40,65,3,1
+STU125,22,Computer Science,BCA,6.36,74,61,47,2,1
+STU126,22,Management,BBA,8.26,69,83,94,2,1
+STU127,22,Mechanical,B.Tech,6.69,73,61,57,2,1
+STU128,21,Information Technology,B.Tech,8.13,65,67,57,0,1
+STU129,22,Computer Science,BCA,5.94,83,58,85,2,1
+STU130,21,Management,BBA,6.59,74,72,59,4,1
+STU131,22,Electronics,M.Tech,7.8,80,93,84,2,-1
+STU132,23,Computer Science,MCA,6.77,39,61,45,3,1
+STU133,25,Commerce,B.Com,7.16,94,58,80,1,1
+STU134,24,Commerce,MBA,7.08,55,75,76,1,-1
+STU135,20,Mechanical,B.Tech,6.55,66,53,89,1,1
+STU136,25,Mechanical,B.Tech,5.09,72,56,70,2,1
+STU137,24,Computer Science,BCA,6.79,35,68,78,3,1
+STU138,22,Computer Science,B.Tech,5.0,69,67,63,3,1
+STU139,25,Computer Science,BCA,6.49,72,71,92,0,1
+STU140,22,Electronics,M.Tech,8.45,62,63,66,1,1
+STU141,25,Mechanical,M.Tech,7.07,79,35,51,4,1
+STU142,25,Information Technology,MCA,6.98,55,71,73,3,1
+STU143,23,Management,BBA,6.93,76,43,71,2,1
+STU144,23,Mechanical,M.Tech,6.93,62,79,42,1,1
+STU145,21,Information Technology,MCA,8.51,88,48,78,2,1
+STU146,23,Computer Science,BCA,7.39,73,90,84,2,-1
+STU147,20,Information Technology,B.Tech,6.06,69,45,57,1,1
+STU148,21,Computer Science,MCA,9.16,85,72,75,2,-1
+STU149,20,Mechanical,B.Tech,7.93,75,80,66,2,1
+STU150,25,Information Technology,B.Tech,8.64,61,100,80,4,1
+STU151,21,Information Technology,B.Tech,8.07,86,80,77,2,1
+STU152,23,Electronics,M.Tech,7.11,61,25,49,2,0
+STU153,24,Information Technology,BCA,7.5,100,91,62,1,1
+STU154,23,Management,MBA,6.78,89,62,99,3,1
+STU155,23,Electronics,B.Tech,8.24,73,50,47,2,1
+STU156,23,Commerce,BBA,5.0,57,52,96,2,1
+STU157,21,Information Technology,B.Tech,7.55,81,54,79,1,1
+STU158,21,Mechanical,B.Tech,7.18,59,48,62,4,1
+STU159,22,Information Technology,BCA,7.55,67,75,37,2,1
+STU160,22,Commerce,B.Com,8.14,42,43,69,8,1
+STU161,24,Electronics,B.Tech,5.0,69,63,71,2,0
+STU162,24,Computer Science,BCA,5.43,47,81,63,2,1
+STU163,22,Management,MBA,6.36,73,68,45,0,1
+STU164,22,Commerce,MBA,5.76,53,47,77,3,-1
+STU165,22,Mechanical,M.Tech,6.53,48,65,77,1,1
+STU166,24,Information Technology,B.Tech,7.19,46,45,67,2,1
+STU167,24,Mechanical,M.Tech,6.46,64,36,34,1,0
+STU168,22,Electronics,B.Tech,5.72,60,46,72,3,0
+STU169,25,Computer Science,MCA,8.53,52,67,86,4,1
+STU170,21,Computer Science,BCA,7.28,58,74,100,2,1
+STU171,22,Electronics,M.Tech,8.43,76,90,34,1,1
+STU172,21,Electronics,M.Tech,6.33,67,61,70,5,1
+STU173,23,Computer Science,MCA,7.88,49,70,65,4,1
+STU174,24,Information Technology,BCA,6.95,44,70,42,5,1
+STU175,23,Information Technology,BCA,7.2,73,54,65,4,1
+STU176,23,Commerce,B.Com,6.44,61,38,52,2,1
+STU177,24,Electronics,M.Tech,7.05,81,56,44,4,1
+STU178,21,Computer Science,MCA,5.38,64,38,60,4,1
+STU179,20,Information Technology,BCA,6.59,32,73,65,4,-1
+STU180,20,Mechanical,B.Tech,5.73,52,89,82,1,1
+STU181,20,Computer Science,MCA,7.1,67,62,46,2,1
+STU182,24,Management,BBA,7.32,63,90,74,3,1
+STU183,24,Information Technology,BCA,6.39,56,51,59,2,1
+STU184,23,Information Technology,BCA,7.27,51,53,58,0,1
+STU185,22,Computer Science,B.Tech,8.08,58,100,60,4,1
+STU186,23,Computer Science,MCA,6.02,86,73,68,3,1
+STU187,23,Management,BBA,8.27,48,71,70,2,1
+STU188,20,Information Technology,MCA,6.61,59,62,73,3,1
+STU189,20,Mechanical,M.Tech,8.21,43,39,70,1,1
+STU190,25,Electronics,M.Tech,8.18,79,66,37,2,1
+STU191,25,Information Technology,BCA,8.84,62,70,77,1,-1
+STU192,23,Commerce,B.Com,7.29,72,62,87,1,1
+STU193,23,Commerce,B.Com,5.82,32,59,51,0,1
+STU194,21,Mechanical,B.Tech,7.44,65,77,73,1,-1
+STU195,23,Computer Science,BCA,7.89,55,92,81,1,1
+STU196,25,Management,MBA,6.81,70,78,59,4,1
+STU197,24,Electronics,B.Tech,7.96,93,62,68,4,1
+STU198,20,Information Technology,BCA,6.38,48,27,63,1,1
+STU199,20,Computer Science,BCA,6.62,82,72,65,2,1
+STU200,25,Electronics,M.Tech,7.66,58,76,74,4,1
+STU201,24,Management,MBA,8.28,44,89,66,3,1
+STU202,21,Computer Science,B.Tech,6.78,54,84,48,3,1
+STU203,20,Commerce,MBA,5.91,30,53,41,2,1
+STU204,24,Information Technology,MCA,7.46,43,56,70,4,1
+STU205,21,Electronics,B.Tech,6.95,56,72,70,1,-1
+STU206,23,Computer Science,B.Tech,6.88,69,91,48,1,1
+STU207,22,Commerce,B.Com,7.38,61,67,63,1,1
+STU208,22,Commerce,MBA,6.35,44,68,74,0,1
+STU209,25,Information Technology,MCA,7.52,68,59,97,0,-1
+STU210,23,Information Technology,MCA,7.46,48,85,65,3,1
+STU211,20,Information Technology,B.Tech,7.37,69,56,75,4,-1
+STU212,22,Computer Science,BCA,7.79,32,72,60,2,1
+STU213,23,Commerce,BBA,6.71,81,47,71,2,1
+STU214,22,Information Technology,B.Tech,6.16,74,68,68,1,1
+STU215,25,Management,BBA,7.58,79,60,41,4,1
+STU216,23,Information Technology,MCA,7.02,82,64,74,1,1
+STU217,22,Electronics,B.Tech,7.26,49,65,67,2,-1
+STU218,21,Information Technology,BCA,7.37,84,79,65,3,1
+STU219,21,Commerce,MBA,7.3,80,80,55,0,1
+STU220,24,Commerce,BBA,5.4,50,69,63,3,1
+STU221,25,Mechanical,B.Tech,8.16,75,78,63,3,1
+STU222,23,Computer Science,MCA,6.35,66,61,69,2,1
+STU223,24,Mechanical,B.Tech,6.8,72,51,62,1,1
+STU224,23,Mechanical,B.Tech,7.1,63,100,72,1,1
+STU225,20,Information Technology,MCA,7.33,68,78,55,3,-1
+STU226,24,Computer Science,B.Tech,6.42,57,46,85,2,1
+STU227,23,Management,MBA,6.55,53,45,62,2,1
+STU228,20,Mechanical,M.Tech,7.83,65,100,70,0,1
+STU229,22,Mechanical,M.Tech,7.07,61,97,74,1,1
+STU230,21,Mechanical,M.Tech,7.38,41,64,67,2,1
+STU231,21,Computer Science,B.Tech,8.33,68,64,73,0,-1
+STU232,24,Management,MBA,8.23,92,99,54,1,1
+STU233,25,Computer Science,MCA,7.3,57,67,55,1,1
+STU234,21,Mechanical,M.Tech,9.5,82,85,51,2,1
+STU235,24,Commerce,MBA,6.25,60,80,55,2,1
+STU236,24,Electronics,B.Tech,6.42,64,80,52,3,1
+STU237,23,Electronics,M.Tech,8.34,81,33,56,1,-1
+STU238,21,Commerce,B.Com,7.84,68,39,60,0,1
+STU239,24,Computer Science,B.Tech,7.33,30,46,93,3,1
+STU240,20,Computer Science,BCA,7.68,76,79,98,1,1
+STU241,23,Electronics,B.Tech,6.75,84,78,100,1,1
+STU242,20,Electronics,M.Tech,6.27,30,54,72,4,1
+STU243,21,Mechanical,B.Tech,7.26,76,72,62,2,-1
+STU244,21,Commerce,BBA,8.4,73,33,74,2,1
+STU245,20,Mechanical,M.Tech,7.47,69,59,68,1,1
+STU246,20,Information Technology,BCA,8.75,72,40,64,3,-1
+STU247,23,Commerce,BBA,7.85,70,72,50,2,1
+STU248,25,Management,MBA,8.85,60,68,73,1,1
+STU249,20,Mechanical,M.Tech,8.03,55,66,65,0,1
+STU250,24,Computer Science,MCA,7.73,60,69,65,4,1
+STU251,21,Computer Science,B.Tech,8.38,72,40,76,1,1
+STU252,23,Management,MBA,6.74,64,53,75,5,1
+STU253,20,Electronics,B.Tech,6.83,31,55,54,2,1
+STU254,23,Information Technology,B.Tech,6.42,56,71,34,3,1
+STU255,20,Commerce,B.Com,6.59,66,92,45,2,1
+STU256,24,Commerce,MBA,6.17,68,76,65,3,1
+STU257,21,Electronics,B.Tech,6.72,78,76,59,0,1
+STU258,25,Computer Science,B.Tech,6.77,68,79,58,1,1
+STU259,22,Information Technology,MCA,5.95,53,47,60,4,1
+STU260,25,Computer Science,BCA,6.25,65,28,69,1,1
+STU261,21,Mechanical,M.Tech,7.16,67,63,68,2,1
+STU262,22,Electronics,M.Tech,8.06,61,82,56,4,1
+STU263,21,Mechanical,B.Tech,8.26,80,90,79,3,1
+STU264,20,Information Technology,MCA,7.43,81,69,58,6,1
+STU265,21,Commerce,B.Com,9.19,86,74,61,1,1
+STU266,22,Mechanical,B.Tech,7.46,72,64,81,1,1
+STU267,23,Mechanical,M.Tech,7.63,65,80,66,0,1
+STU268,23,Mechanical,B.Tech,5.38,69,30,65,3,0
+STU269,22,Information Technology,BCA,8.76,80,74,85,3,1
+STU270,22,Mechanical,B.Tech,7.69,100,78,87,4,1
+STU271,22,Information Technology,MCA,8.22,71,76,73,4,1
+STU272,25,Information Technology,BCA,7.69,81,42,55,3,1
+STU273,24,Information Technology,MCA,7.41,87,52,53,1,-1
+STU274,22,Commerce,BBA,8.06,63,64,41,4,1
+STU275,23,Management,MBA,7.42,61,64,85,2,1
+STU276,25,Mechanical,B.Tech,7.14,68,83,83,0,-1
+STU277,25,Mechanical,M.Tech,7.82,69,53,53,2,1
+STU278,23,Electronics,M.Tech,9.71,62,48,85,3,1
+STU279,25,Management,MBA,6.14,54,55,46,1,1
+STU280,25,Electronics,M.Tech,7.18,58,76,87,2,1
+STU281,20,Information Technology,MCA,5.34,68,76,63,2,1
+STU282,22,Management,MBA,6.95,87,34,49,0,1
+STU283,25,Commerce,MBA,8.2,80,73,72,1,1
+STU284,20,Mechanical,B.Tech,8.45,76,69,72,4,1
+STU285,23,Management,BBA,7.27,70,68,81,0,1
+STU286,22,Management,BBA,5.38,64,47,61,3,0
+STU287,24,Information Technology,MCA,6.71,66,57,53,3,-1
+STU288,20,Mechanical,M.Tech,5.33,76,75,81,1,1
+STU289,22,Commerce,B.Com,5.5,63,74,50,3,1
+STU290,25,Computer Science,MCA,6.64,79,54,57,2,1
+STU291,24,Information Technology,MCA,6.94,65,57,100,0,1
+STU292,22,Electronics,B.Tech,6.14,87,50,74,1,1
+STU293,23,Electronics,B.Tech,6.59,59,86,65,4,1
+STU294,23,Commerce,MBA,7.8,61,64,80,3,1
+STU295,20,Mechanical,B.Tech,5.76,53,52,61,1,0
+STU296,20,Computer Science,BCA,8.02,83,83,45,0,1
+STU297,24,Commerce,B.Com,7.08,95,96,43,1,-1
+STU298,21,Computer Science,B.Tech,6.15,71,59,74,2,1
+STU299,23,Information Technology,MCA,7.97,61,53,59,3,1
+STU300,25,Computer Science,BCA,7.46,57,92,66,1,1
